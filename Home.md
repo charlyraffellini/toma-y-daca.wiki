@@ -4,10 +4,6 @@
 
 #### Login con Facebook
 _**GET** /facelogin_ >> Esto redirige hacia >>> _**GET** /face_
- 
-
-#### Usuario
-_**GET** /me_ 
 - Respuesta:
 ```
 {
@@ -17,11 +13,67 @@ _**GET** /me_
 }
 ```
 
+#### Usuario
+_**GET** /me_ 
+- Respuesta:
+```
+{
+ "id":00000000000000000, 
+ "fullname":"XXXXXXX XXXXXXX"
+}
+```
+
+_**GET** /users_ 
+- Respuesta:
+```
+[
+ {
+  "id":00000000000000000, 
+  "fullname":"XXXXXXX XXXXXXX"
+ },
+ {...}
+]
+```
+
 #### Amigos
- 
+_**GET** /friends_ 
+- Respuesta:
+```
+[
+ {
+  "id":00000000000000000, 
+  "fullname":"XXXXXXX XXXXXXX"
+ },
+ {...}
+]
+```
+
+_**POST** /friends_ 
+- Body:
+```
+{
+ "friendId":00000000000000000
+}
+```
 
 #### Items
- 
+_**GET** /items_ 
+- Respuesta:
+```
+[
+ {
+  "id":00000000000000000, 
+  "owner":
+  {
+   "id":00000000000000000, 
+   "fullname":"XXXXXXX XXXXXXX"
+  },
+  "description":"Una descripción",
+  "picture": "Una foto"
+ },
+ {...}
+]
+```
 
 #### Cambios
  
