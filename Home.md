@@ -75,5 +75,35 @@ _**GET** /items_
 ]
 ```
 
+_**GET** /friends/{friendId}/items_ 
+- Respuesta:
+```
+[
+ {
+  "id":00000000000000000, 
+  "owner":
+  {
+   "id":00000000000000000, 
+   "fullname":"XXXXXXX XXXXXXX"
+  },
+  "description":"Una descripción",
+  "picture": "Una foto"
+ },
+ {...}
+]
+```
+
+_**POST** /items_ 
+- Body:
+```
+{
+ "meliId":"MLA000000000",
+ "wallPost":"True"
+}
+```
+- Response: _itemId_
+
+_**DELETE** /items/{itemId}_ 
+
 #### Cambios
  
