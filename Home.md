@@ -12,7 +12,9 @@ _**GET** /facelogin_ >> Esto redirige hacia >>> _**GET** /face_
  "accessToken":"CAAMVcjM3wl8EstoEsUnAccessTokenTruchoNl2OCggI2g7HUw8ZAKmw8ZBnZBtcpa8ZCibtyz8DIro6ZAzwxWPEaK6OwGyeRA9TebZA5fKLDQRAAPS70dVPf7dEXZClmPWCfi9f0XDAmTs2TXOphoriX5OYFsMOBZC5GZBp4nZA0zmy8FfZCCZA2lVKf1HtHkH9dhjUKlTDZBDf6UIcvppkuLO1"
 }
 ```
-- 
+
+-- 
+
 #### Usuario
 _**GET** /me_ 
 - Respuesta:
@@ -35,6 +37,8 @@ _**GET** /users_
 ]
 ```
 
+-- 
+
 #### Amigos
 _**GET** /friends_ 
 - Respuesta:
@@ -55,6 +59,8 @@ _**POST** /friends_
  "friendId":00000000000000000
 }
 ```
+
+-- 
 
 #### Items
 _**GET** /items_ 
@@ -98,12 +104,64 @@ _**POST** /items_
 ```
 {
  "meliId":"MLA000000000",
- "wallPost":"True"
+ "wallPost":("True"|"False")
 }
 ```
 - Response: _itemId_
 
 _**DELETE** /items/{itemId}_ 
 
+-- 
+
 #### Cambios
- 
+_**GET** /trades_ 
+- Respuesta:
+```
+[
+ {
+  "senderItem":
+  {
+   "id":00000000000000000, 
+   "owner":
+   {
+    "id":00000000000000000, 
+    "fullname":"XXXXXXX XXXXXXX"
+   },
+   "description":"Una descripción",
+   "picture": "Una foto"
+  },
+  "receiverItem":
+  {
+   "id":00000000000000000, 
+   "owner":
+   {
+    "id":00000000000000000, 
+    "fullname":"XXXXXXX XXXXXXX"
+   },
+   "description":"Una descripción",
+   "picture": "Una foto"
+  }
+ },
+ {...}
+]
+```
+
+_**POST** /trades_ 
+- Body:
+```
+{
+ "friendId":00000000000000000,
+ "friendItemId":00000000000000000,
+ "userItemId":00000000000000000
+}
+```
+- Response: _tradeId_
+
+_**PUT** /trades/{tradeId}_ 
+- Body:
+```
+{
+ "response":("accepted"|"rejected"),
+ "wallPost":("True"|"False")
+}
+```
