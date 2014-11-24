@@ -12,7 +12,7 @@ _**GET** /facelogin_ >> Esto redirige hacia >>> _**GET** /face_
  "accessToken":"CAAMVcjM3wl8EstoEsUnAccessTokenTruchoNl2OCggI2g7HUw8ZAKmw8ZBnZBtcpa8ZCibtyz8DIro6ZAzwxWPEaK6OwGyeRA9TebZA5fKLDQRAAPS70dVPf7dEXZClmPWCfi9f0XDAmTs2TXOphoriX5OYFsMOBZC5GZBp4nZA0zmy8FfZCCZA2lVKf1HtHkH9dhjUKlTDZBDf6UIcvppkuLO1"
 }
 ```
-
+- 
 #### Usuario
 _**GET** /me_ 
 - Respuesta:
