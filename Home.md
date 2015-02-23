@@ -18,7 +18,7 @@ _**GET** /facelogin_ >> Esto redirige hacia >>> _**GET** /face_
 }
 ```
 
--- 
+--- 
 
 #### Usuario
 _**GET** /me_ 
@@ -42,7 +42,7 @@ _**GET** /users_
 ]
 ```
 
--- 
+--- 
 
 #### Amigos
 _**GET** /friends_ 
@@ -65,7 +65,7 @@ _**POST** /friends_
 }
 ```
 
--- 
+--- 
 
 #### Items
 _**GET** /items_ 
@@ -116,9 +116,9 @@ _**POST** /items_
 
 _**DELETE** /items/{itemId}_ 
 
--- 
+--- 
 
-#### Cambios
+#### Intercambios
 _**GET** /trades_ 
 - Respuesta:
 ```
