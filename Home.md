@@ -1,7 +1,16 @@
-# Esta es la Documentación de Toma-y-Daca
+# Documentación de Toma-y-Daca
+
+_Integrantes:_
+* López Cañás, Federico | 144.398-7 
+* Palumbo, Nahuel | 144.152-8 
+* Raffellini, Carlos Esteban | 128.577-4 
+* Sorella, Javier | 120.236-4 
 
 ## Deploy en Entorno local
  - Ver [Readme.md](https://github.com/charlyraffellini/toma-y-daca/blob/staging/README.md)
+
+## Facebook App
+ - https://apps.facebook.com/tacs_grupo_tres/
 
 ## Requests to API
  - Todos los requests a endpoints serán accesibles una vez abierta la sesión con /facelogin.
