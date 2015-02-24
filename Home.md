@@ -1,11 +1,13 @@
-# Hola, esta es la Documentación de toma-y-daca
+# Esta es la Documentación de Toma-y-Daca
+
+## Deploy en Entorno local
+ - Ver [Readme.md](https://github.com/charlyraffellini/toma-y-daca/blob/staging/README.md)
 
 ## Requests to API
-
  - Todos los requests a endpoints serán accesibles una vez abierta la sesión con /facelogin.
  - Para hacer POST mediande Postman, utilizar siempre el formato x-www-form-urlencoded.
 
-----
+--
 
 #### Login con Facebook
 _**GET** /facelogin_ >> Esto redirige hacia >>> _**GET** /face_
