@@ -77,8 +77,8 @@ _**POST** /friends_
 }
 ```
 - Devuelve 500 si friendId no se encuentra en DB.
---- 
 
+--- 
 #### Items
 _**GET** /items_ 
 - Respuesta:
@@ -126,6 +126,7 @@ _**POST** /items_
 ```
 - Response: _itemId_
 - Devuelve 500 si la api de Meli no encuentra meliId
+
 
 _**DELETE** /items/{itemId}_ 
 
