@@ -14,6 +14,7 @@ _Integrantes:_
 
 ## Requests to API
  - Todos los requests a endpoints serán accesibles una vez abierta la sesión con /facelogin.
+ - Todos los recursos pegan contra http://staging-toma-y-daca.appspot.com/
  - Para hacer POST mediande Postman, utilizar siempre el formato x-www-form-urlencoded.
 
 --
