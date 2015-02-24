@@ -76,7 +76,7 @@ _**POST** /friends_
  "friendId":00000000000000000
 }
 ```
-
+- Devuelve 500 si friendId no se encuentra en DB.
 --- 
 
 #### Items
@@ -125,6 +125,7 @@ _**POST** /items_
 }
 ```
 - Response: _itemId_
+- Devuelve 500 si la api de Meli no encuentra meliId
 
 _**DELETE** /items/{itemId}_ 
 
@@ -173,6 +174,7 @@ _**POST** /trades_
 }
 ```
 - Response: _tradeId_
+- Devuelve 500 si friendId, friendItemId o userItemId no se encuentran en DB, o si alguno de los items no pertenecen a sus usuarios.
 
 _**PUT** /trades/{tradeId}_ 
 - Body:
