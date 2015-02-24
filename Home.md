@@ -41,7 +41,7 @@ _**GET** /me_
  "fullname":"XXXXXXX XXXXXXX"
 }
 ```
-
+--
 _**GET** /users_ 
 - Respuesta:
 ```
@@ -68,7 +68,7 @@ _**GET** /friends_
  {...}
 ]
 ```
-
+--
 _**POST** /friends_ 
 - Body:
 ```
@@ -97,7 +97,7 @@ _**GET** /items_
  {...}
 ]
 ```
-
+--
 _**GET** /friends/{friendId}/items_ 
 - Respuesta:
 ```
@@ -115,7 +115,7 @@ _**GET** /friends/{friendId}/items_
  {...}
 ]
 ```
-
+--
 _**POST** /items_ 
 - Body:
 ```
@@ -127,7 +127,7 @@ _**POST** /items_
 - Response: _itemId_
 - Devuelve 500 si la api de Meli no encuentra meliId
 
-
+--
 _**DELETE** /items/{itemId}_ 
 
 --- 
@@ -164,7 +164,7 @@ _**GET** /trades_
  {...}
 ]
 ```
-
+--
 _**POST** /trades_ 
 - Body:
 ```
@@ -175,8 +175,11 @@ _**POST** /trades_
 }
 ```
 - Response: _tradeId_
-- Devuelve 500 si friendId, friendItemId o userItemId no se encuentran en DB, o si alguno de los items no pertenecen a sus usuarios.
+- Devuelve 500 si:
+  - friendId, friendItemId o userItemId no se encuentran en DB
+  - alguno de los items no pertenecen a sus usuarios
 
+--
 _**PUT** /trades/{tradeId}_ 
 - Body:
 ```
@@ -185,3 +188,6 @@ _**PUT** /trades/{tradeId}_
  "wallPost":("True"|"False")
 }
 ```
+- Devuelve 500 si:
+  - El {tradeId} no pertenece al usuario logueado
+  - El {tradeId} no existe
