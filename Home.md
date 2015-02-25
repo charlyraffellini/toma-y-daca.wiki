@@ -8,6 +8,11 @@ _Integrantes:_
 
 ## Deploy en Entorno local
  - Ver [Readme.md](https://github.com/charlyraffellini/toma-y-daca/blob/staging/README.md)
+ - En entornos de 32-bits, cambiar los siguientes parámetros de la configuración del Pom:
+ <jvmFlag>-Xms512m</jvmFlag>
+ <jvmFlag>-Xmx512m</jvmFlag>
+ <jvmFlag>-XX:PermSize=256m</jvmFlag>
+ <jvmFlag>-XX:MaxPermSize=512m</jvmFlag>
 
 ## Facebook App
  - https://apps.facebook.com/tacs_grupo_tres/
