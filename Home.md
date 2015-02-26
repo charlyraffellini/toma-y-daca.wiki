@@ -185,6 +185,7 @@ _**POST** /trades_
 - Devuelve 500 si:
   - friendId, friendItemId o userItemId no se encuentran en DB
   - alguno de los items no pertenecen a sus usuarios
+  - el usuario no es amigo de friendId
 
 --
 _**PUT** /trades/{tradeId}_ 
