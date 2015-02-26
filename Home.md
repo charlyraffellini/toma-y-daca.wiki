@@ -8,6 +8,7 @@ _Integrantes:_
 
 ## Facebook App
  - Se accede mediante el siguiente link: https://apps.facebook.com/tacs_grupo_tres/
+ - Recomendamos correr la App en Chrome (algunos JS no corren bien en Firefox)
 
 ## Deploy en Entorno local
  - Ver [Readme.md](https://github.com/charlyraffellini/toma-y-daca/blob/staging/README.md)
