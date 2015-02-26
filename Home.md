@@ -201,6 +201,8 @@ _**PUT** /trades/{tradeId}_
   - El {tradeId} no pertenece al usuario logueado
   - El {tradeId} no existe
 
+----
+
 ## Interfaz Gráfica
   - **Toma-y-Daca**: Mensaje de Bienvenida
   - **Buscar Items**: Buscar items en Mercado Libre a partir de un input. Se elije un item, el cual puede guardarse en "Mis Items", con la opción de publicar dicha acción en el muro de FB.
@@ -209,6 +211,8 @@ _**PUT** /trades/{tradeId}_
   - **Mis Amigos**: Se listan los amigos guardados en "Usuarios".
   - **Items de Amigos**: Se listan todos los items de mis amigos, con la opción de solicitar un trueque de alguno de ellos. Se cargará una nueva vista dando la opción de elegir uno de mis items a cambio y así enviar una solicitud.
   - **Solicitudes**: Se listan las solicitudes que me fueron enviadas por otros usuarios, con la opción de Aceptar o Rechazar la solicitud y enviar un post al muro de la contraparte.
+
+----
 
 ## Tecnologías Utilizadas
  - NinjaFramework
