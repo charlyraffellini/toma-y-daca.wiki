@@ -1,4 +1,4 @@
-# Documentación de Toma-y-Daca
+# Toma-y-Daca
 
 _Integrantes:_
 * López Cañás, Federico | 144.398-7 
