@@ -4,7 +4,7 @@ _Integrantes:_
 * López Cañás, Federico | 144.398-7 
 * Palumbo, Nahuel | 144.152-8 
 * Raffellini, Carlos Esteban | 128.577-4 
-* Sorella, Javier | 120.236-4 
+* Sorella, Javier Victor | 120.236-4 
 
 ## Facebook App
  - Se accede mediante el siguiente link: https://apps.facebook.com/tacs_grupo_tres/
