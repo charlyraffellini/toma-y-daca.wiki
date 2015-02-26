@@ -6,6 +6,9 @@ _Integrantes:_
 * Raffellini, Carlos Esteban | 128.577-4 
 * Sorella, Javier | 120.236-4 
 
+## Facebook App
+ - Se accede mediante el siguiente link: https://apps.facebook.com/tacs_grupo_tres/
+
 ## Deploy en Entorno local
  - Ver [Readme.md](https://github.com/charlyraffellini/toma-y-daca/blob/staging/README.md)
  - En entornos de 32-bits, cambiar el siguiente parámetro de la configuración del Pom:
@@ -16,9 +19,6 @@ _Integrantes:_
 ``
 <jvmFlag>-Xmx1024m</jvmFlag>
 ``
-
-## Facebook App
- - https://apps.facebook.com/tacs_grupo_tres/
 
 ## Requests to API
  - Todos los requests a endpoints serán accesibles una vez abierta la sesión con /facelogin.
